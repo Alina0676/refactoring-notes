@@ -2164,7 +2164,7 @@ def parse_age(value):
 
 # Caller ignores None:
 age = parse_age("abc")
-if age > 18:  # TypeError: '>' not supported between 'NoneType' and 'int'
+if age > 18:  # Raises TypeError at runtime: '>' not supported between 'NoneType' and 'int'
     print("Adult")
 ```
 
